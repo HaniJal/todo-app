@@ -60,7 +60,7 @@ npx expo start
 
 Then press:
 
-- **`w`** to open it in the web browser. **Use this one for the Chrome DevTools part of the video.**
+- **`w`** to open it in the web browser.
 - **`i`** for the iOS simulator, or **`a`** for the Android emulator. The app uses `10.0.2.2` automatically on Android.
 - On a **physical phone with Expo Go**, `localhost` means the phone itself. Change `API_URL` at the top of `App.js` to your computer's LAN IP, e.g. `http://192.168.1.20:3001`.
 
