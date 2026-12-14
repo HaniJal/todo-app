@@ -7,12 +7,11 @@ todo-app/
 │   ├── redisClient.js   Redis connection (reads .env)
 │   ├── .env.example     template for your Redis Cloud details
 │   └── package.json
-├── mobile/           React Native app (Expo), runs on web, iOS and Android
+├── frontend/         React Native app (Expo), runs on web, iOS and Android
 │   ├── App.js        all app logic and UI
 │   └── package.json
-├── postman/
-│   └── TODO-backend.postman_collection.json
-└── VIDEO_GUIDE.md    step-by-step plan for the verification video
+└── postman/
+    └── TODO-backend.postman_collection.json
 ```
 
 ## 1. Create a free Redis Cloud database (as shown in class)
@@ -54,7 +53,7 @@ Each time the backend starts, it resets the Redis key `todos` to `[]`, as the as
 ## 3. Start the React Native app
 
 ```bash
-cd mobile
+cd frontend
 npm install
 npx expo start
 ```
