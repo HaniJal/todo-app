@@ -1,0 +1,51 @@
+{
+  "info": {
+    "name": "TODO backend (localhost:3001)",
+    "description": "Calls the Express backend directly, without the React Native app. Run the requests in order.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. GET /load (initial)",
+      "request": { "method": "GET", "url": "http://localhost:3001/load" }
+    },
+    {
+      "name": "2. POST /save",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "[\"brush teeth\", \"study for test\", \"buy groceries\"]",
+          "options": { "raw": { "language": "json" } }
+        },
+        "url": "http://localhost:3001/save"
+      }
+    },
+    {
+      "name": "3. GET /load (confirm persisted)",
+      "request": { "method": "GET", "url": "http://localhost:3001/load" }
+    },
+    {
+      "name": "4. GET /clear",
+      "request": { "method": "GET", "url": "http://localhost:3001/clear" }
+    },
+    {
+      "name": "5. GET /load (confirm empty)",
+      "request": { "method": "GET", "url": "http://localhost:3001/load" }
+    },
+    {
+      "name": "6. POST /save with invalid body (optional)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"not\": \"an array\"}",
+          "options": { "raw": { "language": "json" } }
+        },
+        "url": "http://localhost:3001/save"
+      }
+    }
+  ]
+}
